@@ -1,10 +1,13 @@
 Welcome to the Omega-Insurance wiki!
 
-05.04.2017
+**05.04.2017**
+
 Before a week , after the lesson Daniel Maxhari went into an insurance company and talked to some of the employees . He asked them about the needs of the company and how we can help them with a software solution. They gave him some information about the structure of the company and what kind of the employees need an application. Today he explained us and we start the discussion about the project structure.
 
-30.03.2017
+**30.03.2017**
+
 This time we pronounce all the other suggestions about our project topic and after some discussions finally we made the decision.Our project will be a web application for an insurance company.We decided to use PHP mostly for the back-end and any framework for the front-end and we did some work division in our team. We had to choose a name for the project so we called it "Omega Insurance".
 
-29.03.2017
+**29.03.2017**
+
 The group searched online as many as possible ideas for the project, in order to take them in consideration for the decision. We discussed about the type of the software, if it would be a desktop application or web application. We chose the team leader => Elis Seiti. 
