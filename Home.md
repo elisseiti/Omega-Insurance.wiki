@@ -1,5 +1,12 @@
 Welcome to the Omega-Insurance wiki!
 
+**19.04.2017**
+Anxhela Vercani: Functional Requirements ,User Interface Requirements , Usability.
+Sonila Murataj : Performance ,Manageability/Maintainability ,System Interface/Integration
+Elis Seiti : Security , Data Management
+Gloria Qama : Standards Compliance , Portability
+Daniel Maxhari , Enea Agolli : User Scenarios/Use Cases
+
 **05.04.2017**
 
 Before a week , after the lesson Daniel Maxhari went into an insurance company and talked to some of the employees . He asked them about the needs of the company and how we can help them with a software solution. They gave him some information about the structure of the company and what kind of the employees need an application. Today he explained us and we start the discussion about the project structure.
