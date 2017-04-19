@@ -1,10 +1,15 @@
 Welcome to the Omega-Insurance wiki!
 
 **19.04.2017**
+
 Anxhela Vercani: Functional Requirements ,User Interface Requirements , Usability.
+
 Sonila Murataj : Performance ,Manageability/Maintainability ,System Interface/Integration
+
 Elis Seiti : Security , Data Management
+
 Gloria Qama : Standards Compliance , Portability
+
 Daniel Maxhari , Enea Agolli : User Scenarios/Use Cases
 
 **05.04.2017**
