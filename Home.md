@@ -1,5 +1,23 @@
 Welcome to the Omega-Insurance wiki!
 
+**03.05.2017**
+
+Anxhela Vercani: Draw and upload final sketches.
+
+**26.04.2017**
+
+Anxhela Vercani : Expanded previous topics, added new requirements and correct the old requirements.
+
+Sonila Murataj:  Expanded previous topics.
+
+Elis Seiti: Made the first application schemes
+
+Gloria Qama: Expanded previous topics.
+
+Daniel Maxhari : Expanded User Scenarios.
+
+Enea Agolli : Expanded Use Cases.
+
 **18.04.2017**
 
 Anxhela Vercani: Functional Requirements ,User Interface Requirements , Usability.
