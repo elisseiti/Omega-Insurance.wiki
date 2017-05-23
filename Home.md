@@ -2,6 +2,10 @@ Welcome to the Omega-Insurance wiki!
 
 **03.05.2017**
 
+Anxhela Vercani: Draw all activity diagrams.
+
+**03.05.2017**
+
 Anxhela Vercani: Draw and upload final sketches.
 
 **26.04.2017**
