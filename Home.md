@@ -1,6 +1,10 @@
 Welcome to the Omega-Insurance wiki!
 
-**03.05.2017**
+**30.05.2017**
+
+Anxhela Vercani: Draw all State and Swimlanne diagram.
+
+**23.05.2017**
 
 Anxhela Vercani: Draw all activity diagrams.
 
