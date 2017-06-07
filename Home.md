@@ -2,7 +2,7 @@ Welcome to the Omega-Insurance wiki!
 
 **07.06.2017**
 
-Anxhela Vercani: Completed the file , added new information , arranged the requirements as requested and uploaded the whole file.
+Anxhela Vercani: Completed the file of requirements , added new information , arranged the requirements as requested and uploaded the whole file.
 
 **30.05.2017**
 
