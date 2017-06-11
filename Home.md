@@ -1,5 +1,9 @@
 Welcome to the Omega-Insurance wiki!
 
+**10.06.2017**
+
+Anxhela Vercani: Draw all Sequence Diagram.
+
 **07.06.2017**
 
 Anxhela Vercani: Completed the file of requirements , added new information , arranged the requirements as requested and uploaded the whole file.
