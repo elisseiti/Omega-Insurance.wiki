@@ -1,5 +1,9 @@
 Welcome to the Omega-Insurance wiki!
 
+**11.06.2017**
+
+Anxhela Vercani: Draw class diagram , object diagram. I built the project documentation by structure it and by put everything in the right order . 
+
 **10.06.2017**
 
 Anxhela Vercani: Draw all Sequence Diagram.
